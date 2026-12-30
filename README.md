@@ -51,7 +51,6 @@ step 05 the notebook pasted the feature lists as encoded strings; the script her
 computes them from `importance.csv` and `drift.csv`. Step 06 was written afterwards
 to reproduce the statistical analysis.
 
-AI assistance (Claude, Anthropic) was used in writing and organising this code.
 
 ## Licence
 
