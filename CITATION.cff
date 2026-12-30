@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Label-free feature drift and cross-network failure of flow-based intrusion detectors"
+authors:
+  - family-names: "Owusu Afriyie"
+    given-names: "Reuben"
+license: MIT
+repository-code: "https://github.com/AfriyieReuben/label-free-drift-ids"
